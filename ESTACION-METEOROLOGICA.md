@@ -148,6 +148,11 @@ Después de esto faltaría añadir un gestor de tarjetas para esto nos iremos a 
 Seguidamente de descargar el programa vamos a **`herramientas`** y nos aseguramos de que la placa es la **`ESP32 Dev Module`**
 ***
 ![](https://www.prometec.net/wp-content/uploads/2018/02/arduino-ide.png)
+
+Luego de hacer este paso dentro del código de Arduino insertaremos tanto nuestro **Wifi** nombre y contraseña y nuestro **`Write API key`** que se explicara como sacar ese codigo en el apartado de la conexión Thingspeak . 
+  
+![foto](https://github.com/V1c7hor/Estacion-Meteorologica/blob/main/arduino%20captura.png?raw=true)
+
 ***
 
 ## CONEXION CON THINGSPEAK
