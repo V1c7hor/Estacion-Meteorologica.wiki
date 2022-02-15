@@ -143,6 +143,13 @@ Después de esto faltaría añadir un gestor de tarjetas para esto nos iremos a 
 
 ***
 
+**`Programa de Arduino Estación Meteorológica`** [**Github**](https://github.com/V1c7hor/Estacion-Meteorologica/blob/main/Weather_Station_VA.ino)
+
+Seguidamente de descargar el programa vamos a **`herramientas`** y nos aseguramos de que la placa es la **`ESP32 Dev Module`**
+***
+![](https://www.prometec.net/wp-content/uploads/2018/02/arduino-ide.png)
+***
+
 ## CONEXION CON THINGSPEAK
 
 Para este paso nos crearemos nuestra cuenta en thingspeak . Después de crear la cuenta nos iremos a **`channel`** y dentro seleccionaremos **`Mychannel`** , aquí crearemos nuestros fields en los que pondremos las caracteristicas de cada sensor del 1 al 8 como se muestra debajo.
