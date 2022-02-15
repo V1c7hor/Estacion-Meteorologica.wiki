@@ -149,21 +149,21 @@ Para este paso nos crearemos nuestra cuenta en thingspeak .
 
 En la que tendremos que poner los siguientes datos :
 
-**1.**
+**1. Temperature**
  
-**2.**
+**2. Humidity**
 
-**3.**
+**3. Pressure**
    
-**4.** 
+**4. UV Index** 
 
-**5.**
+**5. Wind Speed**
 
-**6.**
+**6. Wind Direction**
 
-**7.** 
+**7. Rain Fall** 
 
-**8.**
+**8. Battery Voltage**
 
 
 
