@@ -1,6 +1,6 @@
 # ESTACIÓN METEOROLÓGICA
 
-![](https://media.istockphoto.com/photos/weather-station-receiving-transmission-picture-id121080798?k=20&m=121080798&s=612x612&w=0&h=r-xpPgxmSjgURAUqS0xQ8ki4xEA-u052psLEXNtrh1E=)
+![](https://github.com/V1c7hor/Estacion-Meteorologica/blob/main/Foto%20estacion%20meteorologica.jpg?raw=true)
 
 ## Pasos a seguir para crear una estación meteorológica
 Para este proyecto  vamos a aprender cómo hacer una estación meteorológica inalámbrica alimentada mediante  energía solar , con  el uso de un módulo Wifi ESP32 y algunos sensores  lograremos tener información en tiempo real . 
