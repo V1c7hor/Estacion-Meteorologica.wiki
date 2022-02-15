@@ -147,7 +147,9 @@ Después de esto faltaría añadir un gestor de tarjetas para esto nos iremos a 
 
 Para este paso nos crearemos nuestra cuenta en thingspeak . Después de crear la cuenta nos iremos a **`channel`** y dentro seleccionaremos **`Mychannel`** , aquí crearemos nuestros fields en los que pondremos las caracteristicas de cada sensor del 1 al 8 como se muestra debajo.
 
- 
+>**THINGSPEAK**
+* [**Pagina Web**](https://thingspeak.com/) 
+
 ![](https://inwfile.com/s-fu/mhzeyl.jpg)
 
 En la que tendremos que poner los siguientes datos :
@@ -174,7 +176,7 @@ Una vez echo esto iremos arriba al apartado **`API KeY`** y copiaremos el **`Wri
 
 Con esto ya estaría funcional nuestra estación meteorológica.
 
-
+***
 
 
 
