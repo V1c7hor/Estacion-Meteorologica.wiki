@@ -145,7 +145,10 @@ Después de esto faltaría añadir un gestor de tarjetas para esto nos iremos a 
 
 ## CONEXION CON THINGSPEAK
 
-Para este paso nos crearemos nuestra cuenta en thingspeak . 
+Para este paso nos crearemos nuestra cuenta en thingspeak . Después de crear la cuenta nos iremos a **`channel`** y dentro seleccionaremos **`Mychannel`** , aquí crearemos nuestros fields en los que pondremos las caracteristicas de cada sensor del 1 al 8 como se muestra debajo.
+
+ 
+![](https://inwfile.com/s-fu/mhzeyl.jpg)
 
 En la que tendremos que poner los siguientes datos :
 
@@ -165,7 +168,11 @@ En la que tendremos que poner los siguientes datos :
 
 **8. Battery Voltage**
 
+Una vez echo esto iremos arriba al apartado **`API KeY`** y copiaremos el **`Write API key`** para luego ponerlo en el programa de Arduino y así hacer la comunicación.
 
+![](https://github.com/V1c7hor/Estacion-Meteorologica/blob/main/estacion%20mm.JPG?raw=true)
+
+Con esto ya estaría funcional nuestra estación meteorológica.
 
 
 
