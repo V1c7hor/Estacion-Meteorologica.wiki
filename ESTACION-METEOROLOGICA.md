@@ -11,7 +11,7 @@ Para hacer posible esta estación meteorológica vamos a necesitar los siguiente
 
 ***
 
-> CHIPS                     
+> **CHIPS**                     
 * [BME280](https://www.amazon.com/Dmyond-Atmospheric-Pressure-Temperature-Humidity/dp/B07XKSBQ9B?dchild=1&keywords=bme280&qid=1614277072&sr=8-3&linkCode=sl1&tag=opegreene-20&linkId=a7bc2117d73d0f7eb2ab3e97b1371d81&language=en_US&ref_=as_li_ss_tl) 
 * [DS18B20](https://www.amazon.com/DS18B20-Temperature-Waterproof-Digital-Thermal/dp/B085WBVZHN?dchild=1&keywords=ds18b20&qid=1616433136&sr=8-6&linkCode=sl1&tag=opegreene-20&linkId=2f1de982125dca6b81fe4edc64fe6d13&language=en_US&ref_=as_li_ss_tl)
 * [BH1750](https://www.amazon.com/HiLetgo-GY-302-BH1750-Intensity-Illumination/dp/B00M0F29OS?dchild=1&keywords=bh1750&qid=1616433104&sr=8-2&linkCode=sl1&tag=opegreene-20&linkId=be4f1b2d58fde9fd54e054d229d9b78b&language=en_US&ref_=as_li_ss_tl)
@@ -22,7 +22,7 @@ Para hacer posible esta estación meteorológica vamos a necesitar los siguiente
 
 ***
 
-> RESISTENCIAS
+> **RESISTENCIAS**
 * 1 KΩ  x2
 * 4,7 KΩ  x3
 * 10 KΩ  x1
@@ -31,12 +31,12 @@ Para hacer posible esta estación meteorológica vamos a necesitar los siguiente
 
 ***
 
-> TRANSISTORES
+> **TRANSISTORES**
 * [MCP1700-3.3V](https://www.amazon.com/10PCS-MCP1702-3302E-3-3V-92-3-MCP1702/dp/B01IL71VPG?dchild=1&keywords=mcp1700-3302&qid=1614277291&sr=8-4&linkCode=sl1&tag=opegreene-20&linkId=89c88726b69e06bf794512e70581719d&language=en_US&ref_=as_li_ss_tl)
 
 ***
 
-> CONDENSADORES
+> **CONDENSADORES**
 
 * 0.1 uF  x2
 * 1 uF  x2
@@ -44,7 +44,7 @@ Para hacer posible esta estación meteorológica vamos a necesitar los siguiente
 
 ***
 
-> COMPONENTES
+> **COMPONENTES**
 * [Wind & Rain Sensor](https://www.amazon.com/Weather-Meter-Kit-Anemometer-terminated/dp/B084DBXMPX?dchild=1&keywords=sparkfun+wind+and+rain+sensor&qid=1614277130&sr=8-3&linkCode=sl1&tag=opegreene-20&linkId=e9a2daa6282aa56d751c4b69fbfd81cf&language=en_US&ref_=as_li_ss_tl)
   * Wind Speed ( Sparkfun Weather Meter )
   * Wind Direction ( Sparkfun Weather Meter )
@@ -60,7 +60,7 @@ Para hacer posible esta estación meteorológica vamos a necesitar los siguiente
 
 ***
 
-> HERRAMIENTAS
+> **HERRAMIENTAS**
 * [Estación de soldar](https://www.google.com/shopping/product/5042715519988754151?q=estacion+de+soldadura&prds=epd:17283412033935127216,eto:17283412033935127216_0,rsk:PC_3058408035792851722&sa=X&ved=0ahUKEwi769iqtIH2AhUGSfEDHTTRCMsQ9pwGCAU)
 * [Tenazas](https://www.google.com/shopping/product/13360539414276992579?q=tenazas&prds=epd:10786235037946669078,eto:10786235037946669078_0,rsk:PC_616138079748265835&sa=X&ved=0ahUKEwi3quvFtIH2AhU4SPEDHX9oBzAQ9pwGCAU)
 * [Cortante o Alicates](https://www.google.com/shopping/product/1?q=cortante&prds=epd:8859887341376829913,eto:8859887341376829913_0,pid:8859887341376829913&sa=X&ved=0ahUKEwjgp7jYtIH2AhWxRPEDHVwxBD8Q9pwGCAc)
@@ -72,27 +72,34 @@ Para hacer posible esta estación meteorológica vamos a necesitar los siguiente
 ## MONTAJE DE LA ESTACIÓN METEOROLÓGICA
 Para la creación de esta estación hemos diseñado nuestra **PCB** en la cual habrá que soldar todos los componentes mencionados arriba.
 
+tanto los archivos de `Proteus 8`como  `Gerber X` estarán disponibles para descargar 
 Para el montaje y diseño nos hemos basado en esta imagen en la que se puede ver como están dispuestas las conexiones
+
+
 ![](https://github.com/V1c7hor/Estacion-Meteorologica/blob/main/Captura%20meteorologica.JPG?raw=true)
 
 ***
 Para el recubrimiento de la PCB hemos utilizado una impresora 3D para este proceso, en nuestro caso es la **Artillery Genius** y hemos utilizado estos esquemas de thingiverse para ello:
 
->THINGIVERSE
-*
-*
-*
-*
-*
-
+>**THINGIVERSE**
+* [**Piezas 3D**](https://www.thingiverse.com/thing:4805867/files)
+* *
+* *
+* *
+* *
+* *
 En nuestro caso el archivo de thingiverse es **.STL** por lo cual no es compatible con nuestra impresora 3D para ello hemos descargado un software libre llamado **Ultimaker Cura** para hacer que este proceso , este programa lo que hace es cambiar el archivo de **.STL** a .**gcode** el cual si es compatible para nuestra impresora. 
 
-> ULTIMAKER CURA
+> **ULTIMAKER CURA**
 * 
 * 
 *
+
 Una vez impresas todas  las piezas las montaremos hasta tener este resultado:
+
 ![IMAGEN DE LA ESTACION MONTADA](a)
+
+
 
 
 
