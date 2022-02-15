@@ -23,11 +23,11 @@ Para hacer posible esta estación meteorológica vamos a necesitar los siguiente
 ***
 
 > **RESISTENCIAS**
-* 1 KΩ  x2
-* 4,7 KΩ  x3
-* 10 KΩ  x1
-* 27 KΩ  x1
-* 100 KΩ  x1
+* **1 KΩ**  x2
+* **4,7 KΩ**  x3
+* **10 KΩ**  x1
+* **27 KΩ**  x1
+* **100 KΩ**  x1
 
 ***
 
@@ -38,9 +38,9 @@ Para hacer posible esta estación meteorológica vamos a necesitar los siguiente
 
 > **CONDENSADORES**
 
-* 0.1 uF  x2
-* 1 uF  x2
-* 100 uF  x1
+* **0.1 uF**  x2
+* **1 uF**  x2
+* **100 uF**  x1
 
 ***
 
@@ -72,8 +72,7 @@ Para hacer posible esta estación meteorológica vamos a necesitar los siguiente
 ## MONTAJE DE LA ESTACIÓN METEOROLÓGICA
 Para la creación de esta estación hemos diseñado nuestra **PCB** en la cual habrá que soldar todos los componentes mencionados arriba.
 
-tanto los archivos de `Proteus 8`como  `Gerber X` estarán disponibles para descargar 
-Para el montaje y diseño nos hemos basado en esta imagen en la que se puede ver como están dispuestas las conexiones
+tanto los archivos de `Proteus 8`como  `Gerber X` estarán disponibles para descargar. Para el montaje y diseño nos hemos basado en esta imagen en la que se puede ver como están dispuestas las conexiones .
 
 
 ![](https://github.com/V1c7hor/Estacion-Meteorologica/blob/main/Captura%20meteorologica.JPG?raw=true)
@@ -83,18 +82,88 @@ Para el recubrimiento de la PCB hemos utilizado una impresora 3D para este proce
 
 >**THINGIVERSE**
 * [**Piezas 3D**](https://www.thingiverse.com/thing:4805867/files)
+  * **PCB_Mount_Frame** x1
+  * **Bottom_Mount** x1
+  * **M6_Rod_x_4** x4
+  * **Top_Cover__for_Solar_Panel_Mount** x1
+  * **Middle_Rings_x_12** x12
+  * **Bottom_Plate** x1
+  * **Screen_Top_Cover** x1
 
-
-En nuestro caso el archivo de thingiverse es **.STL** por lo cual no es compatible con nuestra impresora 3D para ello hemos descargado un software libre llamado **Ultimaker Cura** para hacer que este proceso , este programa lo que hace es cambiar el archivo de **.STL** a .**gcode** el cual si es compatible para nuestra impresora. 
+En nuestro caso el archivo de thingiverse es **.STL** por lo cual no es compatible con nuestra impresora 3D para ello hemos descargado un software libre llamado **Ultimaker Cura** para hacer que este proceso , este programa lo que hace es cambiar el archivo de **.STL** a .**gcode** el cual si es compatible para nuestra impresora. Descargar la versión  mas conveniente para vuestro ordenador ya sea **Windows** , **linux** o **Mac**. 
 
 > **ULTIMAKER CURA**
-* 
-* 
-*
+* [**Pagina Web**](https://ultimaker.com/es/software/ultimaker-cura)
+
+Una vez descargado el programa abriremos el archivo **.STL** y en la parte de abajo a la derecha donde pone **`slice`** le damos y nos pondrá el nuevo archivo **gcode** además de la duración que tardaremos en imprimir la pieza . Después de esto cogeremos un **USB** y pondremos en la impresora .
+Nos saldrá un menú como este en nuestra impresora al encenderla ,le daremos a **`Print`** y elegiremos el archivo que queramos imprimir.
+
+![](https://raw.githubusercontent.com/wgcv/RAWR-TFT-Firmware-Artillery3D/docs/img/readme-statusscreen2.jpg)
 
 Una vez impresas todas  las piezas las montaremos hasta tener este resultado:
+Para la parte superior de la estación pondremos la placa solar en la parte superior y la pegaremos con silicona , también pegaremos en el la parte superior el chip **`GY1145`** .
 
-![IMAGEN DE LA ESTACION MONTADA](a)
+![](https://content.instructables.com/ORIG/F69/A4DQ/KNG1C24N/F69A4DQKNG1C24N.jpg?auto=webp&frame=1&width=300&height=370&fit=bounds&md=352c8ed63f35b84d831084b5c881088b)
+![](https://content.instructables.com/ORIG/FSM/EF5L/KMJ66N80/FSMEF5LKMJ66N80.jpg?auto=webp&frame=1&width=364&height=400&fit=bounds&md=67eb137b64ccd5b2920f499085a050e6)
+![](https://content.instructables.com/ORIG/FWQ/CMIU/KMJ66M4D/FWQCMIUKMJ66M4D.jpg?auto=webp&frame=1&width=350&height=350&fit=bounds&md=a5bdcd12eaaab64c00c07865274fc026)
+
+***
+
+## PROGRAMA ARDUINO
+
+Para el programar de esta estación meteorológica hemos utilizado un programa de software libre llamado Arduino . Para que el  **`ESP32 Dev Kit V1`**  funcione correctamente vamos a tener que instalar varias librerías.
+
+>**ARDUINO**
+
+* [**Pagina Web**](https://www.arduino.cc/en/software)
+
+Para descargar librerías iremos a los enlaces de abajo y donde pone **CODE** haremos click y descargaremos el archivo **`.ZIP`**
+![](https://tutorialesgeeks.com/wp-content/uploads/2021/06/1624025504_840_Como-descargar-archivos-y-ver-codigo-desde-GitHub.png)
+
+>**LIBRERIAS**
+* [**ESP32**](https://github.com/espressif/arduino-esp32)
+* [**BME280**](https://github.com/finitespace/BME280)
+* [**Adafruit**](https://github.com/adafruit/Adafruit_SI1145_Library)
+* [**BH1750**](https://github.com/claws/BH1750)
+* [**One Wire**](https://github.com/PaulStoffregen/OneWire)
+* [**Dallas Temperature**](https://github.com/milesburton/Arduino-Temperature-Control-Library)
+
+Una vez descargada la librería **`.ZIP`**  abriremos Arduino y nos iremos al apartado de programa , dentro de este seleccionaremos incluir librería y de daremos click en añadir librerías .zip como se puede ver en la imagen de abajo. Se nos abrirá una ventana le daremos a **`este equipo`** y luego a **`descargas`** y seleccionamos nuestro archivo **`.ZIP`** para poder instalarlo . 
+
+![](https://programarfacil.com/wp-content/uploads/2018/04/7-2-16.png)
+![](https://programarfacil.com/wp-content/uploads/2018/04/7-2-17.png)
+
+Después de esto faltaría añadir un gestor de tarjetas para esto nos iremos a **`archivo`** y dentro seleccionaremos la opción de **`preferencias`** 
+ , también si se prefiere se puede usar el comando **`Ctrl+Coma`**  . Una vez echo esto donde pone gestor de tarjetas añadiremos el enlace **URL** y le daremos al **`ok`** .
+
+> **GESTOR DE TARJETAS**
+* [**ESP32**](https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json)
+
+![](https://www.esploradores.com/wp-content/uploads/2016/09/2-2-1024x496.png)
+
+***
+
+## CONEXION CON THINGSPEAK
+
+Para este paso nos crearemos nuestra cuenta en thingspeak . 
+
+En la que tendremos que poner los siguientes datos :
+
+**1.**
+ 
+**2.**
+
+**3.**
+   
+**4.** 
+
+**5.**
+
+**6.**
+
+**7.** 
+
+**8.**
 
 
 
