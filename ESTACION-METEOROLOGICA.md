@@ -83,11 +83,8 @@ Para el recubrimiento de la PCB hemos utilizado una impresora 3D para este proce
 
 >**THINGIVERSE**
 * [**Piezas 3D**](https://www.thingiverse.com/thing:4805867/files)
-* *
-* *
-* *
-* *
-* *
+
+
 En nuestro caso el archivo de thingiverse es **.STL** por lo cual no es compatible con nuestra impresora 3D para ello hemos descargado un software libre llamado **Ultimaker Cura** para hacer que este proceso , este programa lo que hace es cambiar el archivo de **.STL** a .**gcode** el cual si es compatible para nuestra impresora. 
 
 > **ULTIMAKER CURA**
