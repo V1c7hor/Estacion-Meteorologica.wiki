@@ -74,6 +74,11 @@ Para la creación de esta estación hemos diseñado nuestra **PCB** en la cual h
 
 tanto los archivos de `Proteus 8`como  `Gerber X` estarán disponibles para descargar. Para el montaje y diseño nos hemos basado en esta imagen en la que se puede ver como están dispuestas las conexiones .
 
+>**PROTEUS**
+* [**ESTACION METEOROLOGICA PROGRAMA**](https://github.com/V1c7hor/Estacion-Meteorologica/tree/main/PROTEUS)
+
+>**GERBER X**
+* [**ESTACION METEOROLOGICA GERBER X**](https://github.com/V1c7hor/Estacion-Meteorologica/tree/main/GERBER%20X)
 
 ![](https://github.com/V1c7hor/Estacion-Meteorologica/blob/main/Captura%20meteorologica.JPG?raw=true)
 
