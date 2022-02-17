@@ -82,6 +82,9 @@ tanto los archivos de `Proteus 8`como  `Gerber X` estarán disponibles para desc
 
 ![](https://github.com/V1c7hor/Estacion-Meteorologica/blob/main/Captura%20meteorologica.JPG?raw=true)
 
+Disposición de los componentes en la **PCB** .
+
+![](https://github.com/V1c7hor/Estacion-Meteorologica/blob/main/PROTEUS/PROTEUS%20CONEXIONES.JPG?raw=true)
 ***
 Para el recubrimiento de la PCB hemos utilizado una impresora 3D para este proceso, en nuestro caso es la **Artillery Genius** y hemos utilizado estos esquemas de thingiverse para ello:
 
